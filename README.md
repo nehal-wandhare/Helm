@@ -1,2 +1,1 @@
-# helm-zero-to-hero
-Learn Helm from basics
+HELM
